@@ -10,7 +10,10 @@ The build of a villager
 ### Charisma
 
 ## Skills
-The experience of a villager
+* The experience of a villager
+* Villagers will only be able to master a few skills
+* Skill efficiency is based off it's level, and the level of the associated attribute(s). This can be positive, or negative. Traits can effect skills, too
+* Max 100
 
 ### Mining
 
@@ -37,8 +40,17 @@ Equipment: Pickaxe
 |Tier|Skills|Resources|
 |----|------|---------|
 |Simple|-/-|Rock: 1<br>Stick: 1|
+|Iron|||
+|Steel|||
+||||
+||||
+||||
+||||
 ||||
 
 ### Pickaxe
 
 ### Sickle
+
+## Traits
+
