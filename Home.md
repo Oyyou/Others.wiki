@@ -54,3 +54,9 @@ Equipment: Pickaxe
 
 ## Traits
 
+## Formulas
+* DoublePositiveAttr(DPA) = attrLevel / 100
+* SinglePositiveAttr(SPA) = attrLevel / 50
+* DoubleNegativeAttr(DNA) = attrLevel / 100
+* SingleNegativeAttr(SNA) = attrLevel / 50
+
